@@ -1,4 +1,4 @@
-"""THRESHOLD — A Limbo-inspired atmospheric escape-room anthology in Python/Pygame."""
+"""FOUR LOCKED SILENCES — A monochrome atmospheric escape-room anthology in Python/Pygame."""
 
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ class Game:
 
     def __init__(self) -> None:
         pygame.init()
-        pygame.display.set_caption("THRESHOLD")
+        pygame.display.set_caption("FOUR LOCKED SILENCES")
         self.screen = pygame.display.set_mode((VIRTUAL_W, VIRTUAL_H), pygame.RESIZABLE)
         self.canvas = pygame.Surface((VIRTUAL_W, VIRTUAL_H)).convert()
         self.clock = pygame.time.Clock()
@@ -465,11 +465,13 @@ class Game:
         self.canvas.blit(dim, (0, 0))
 
         cx = VIRTUAL_W // 2
-        title = self.renderer.font_title.render("T H R E S H O L D", True, (246, 248, 248))
-        sub = self.renderer.font_sub.render("Four locked silences between shadow and dawn", True, (206, 210, 214))
-        self.canvas.blit(title, (cx - title.get_width() // 2, 150))
-        pygame.draw.line(self.canvas, (196, 200, 204), (cx - 180, 246), (cx + 180, 246), 1)
-        self.canvas.blit(sub, (cx - sub.get_width() // 2, 260))
+        title_font = self.renderer.font_chapter if self.renderer.font_title.size("FOUR LOCKED SILENCES")[0] > 1020 else self.renderer.font_title
+        title = title_font.render("FOUR LOCKED SILENCES", True, (246, 248, 248))
+        sub = self.renderer.font_sub.render("Between shadow, iron, rain, and dawn", True, (206, 210, 214))
+        self.canvas.blit(title, (cx - title.get_width() // 2, 162))
+        line_half = min(280, title.get_width() // 2)
+        pygame.draw.line(self.canvas, (196, 200, 204), (cx - line_half, 246), (cx + line_half, 246), 1)
+        self.canvas.blit(sub, (cx - sub.get_width() // 2, 262))
 
         mpos = self._to_virtual(pygame.mouse.get_pos())
         self._title_buttons = []

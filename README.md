@@ -1,8 +1,8 @@
-# THRESHOLD
+# FOUR LOCKED SILENCES
 
-A *Limbo*-inspired monochrome side-scrolling escape-room anthology built in **Python + Pygame**, featuring procedural **NumPy** audio and four interconnected puzzle chambers.
+A monochrome atmospheric side-scrolling escape-room anthology built in **Python + Pygame**, featuring procedural **NumPy** audio and four interconnected puzzle chambers.
 
-![THRESHOLD Title Screen](docs/screenshots/title.png)
+![Four Locked Silences Title Screen](docs/screenshots/title.png)
 
 ## Screenshots
 
@@ -13,8 +13,8 @@ A *Limbo*-inspired monochrome side-scrolling escape-room anthology built in **Py
 ## Quick Start
 
 ```bash
-git clone https://github.com/aryansingh3172-ctrl/THRESHOLD.git
-cd THRESHOLD
+git clone https://github.com/aryansingh3172-ctrl/four-locked-silences.git
+cd four-locked-silences
 pip install -r requirements.txt
 python main.py
 ```
@@ -47,10 +47,20 @@ Requires **Python 3.9+**.
 
 ```bash
 pip install pyinstaller
-pyinstaller --onefile --windowed --name THRESHOLD main.py
+pyinstaller --onefile --windowed --name FourLockedSilences main.py
 ```
 
-The bundled app will be created at `dist/THRESHOLD.exe`.
+The bundled app will be created at `dist/FourLockedSilences.exe`.
+
+## Third-Party Notices
+
+All artwork, geometry, and sound effects in this project are generated procedurally by the source code in this repository, with zero external proprietary media or bundled font files (system fonts are loaded dynamically from the player's OS).
+
+When running from source or bundling with PyInstaller, the following open-source libraries are used:
+
+- **Pygame** (`pygame`) — LGPL-2.1 license. Source is available via [pygame.org](https://www.pygame.org/); this repository is open source so users can run or relink with their own version of Pygame.
+- **NumPy** (`numpy`) — BSD-3-Clause (and permissive sub-component licenses: 0BSD, MIT, Zlib, CC0-1.0).
+- **Python** — PSF License.
 
 ## License
 

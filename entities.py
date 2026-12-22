@@ -137,7 +137,7 @@ class InventoryItem:
 
 
 class Player:
-    """Articulated Limbo-style silhouette protagonist with scarf physics."""
+    """Articulated monochrome silhouette protagonist with scarf physics."""
 
     def __init__(self, x: float, y: float) -> None:
         self.rect = pygame.Rect(int(x), int(y), PLAYER_W, PLAYER_H)

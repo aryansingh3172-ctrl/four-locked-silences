@@ -1,4 +1,4 @@
-"""All four interconnected Limbo-style escape chapters."""
+"""All four interconnected monochrome atmospheric escape chapters."""
 
 from __future__ import annotations
 

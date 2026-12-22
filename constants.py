@@ -1,4 +1,4 @@
-"""Core constants and atmospheric palette definitions for THRESHOLD."""
+"""Core constants and atmospheric palette definitions for FOUR LOCKED SILENCES."""
 
 VIRTUAL_W = 1280
 VIRTUAL_H = 720
@@ -18,7 +18,7 @@ MAX_FALL_SPEED = 920.0
 
 # Cohesive monochrome palettes with subtle chapter mood tints
 CHAPTER_PALETTES = {
-    0: {  # Chapter I: Misty Ruins (classic Limbo silver-ash)
+    0: {  # Chapter I: Misty Ruins (monochrome silver-ash)
         "name": "I · MISTY RUINS",
         "subtitle": "Where fog keeps old oaths",
         "bg_top": (196, 200, 202),

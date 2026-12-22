@@ -1,4 +1,4 @@
-"""Limbo-inspired monochrome renderer: lighting, grain, vignette, silhouettes, HUD."""
+"""Monochrome atmospheric renderer: lighting, grain, vignette, silhouettes, HUD."""
 
 from __future__ import annotations
 
@@ -353,7 +353,7 @@ class Renderer:
             arm_sw = -math.sin(player.anim_time * 12.0) * 9.0 * speed_ratio
             pygame.draw.line(surf, body_col, (sh_x, sh_y + 3), (sh_x + arm_sw, hip_y + 3), 4)
 
-        # Head (classic oversized Limbo silhouette)
+        # Head (expressive oversized silhouette)
         head_r = max(9, int(11.0 * sx))
         pygame.draw.circle(surf, body_col, (int(head_x), int(head_y)), head_r)
         # Slight back-rim arc
