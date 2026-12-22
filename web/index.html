@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>FOUR LOCKED SILENCES</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage">
+    <canvas id="game" width="1280" height="720" tabindex="0"></canvas>
+  </div>
+
+  <!-- Mobile touch controls (shown only on touch devices during gameplay) -->
+  <div id="touch-controls" aria-hidden="true">
+    <div class="touch-group left">
+      <button data-key="ArrowLeft" aria-label="Move Left">◀</button>
+      <button data-key="ArrowRight" aria-label="Move Right">▶</button>
+      <button data-key="ArrowDown" aria-label="Climb Down / Crouch">▼</button>
+    </div>
+    <div class="touch-group right">
+      <button data-key="ShiftLeft" aria-label="Pull Crate">PULL</button>
+      <button data-key="KeyE" aria-label="Interact">E</button>
+      <button data-key="ArrowUp" aria-label="Jump or Climb Up">▲</button>
+    </div>
+  </div>
+
+  <script src="constants.js"></script>
+  <script src="audio.js"></script>
+  <script src="renderer.js"></script>
+  <script src="overlays.js"></script>
+  <script src="levels.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
