@@ -1,16 +1,18 @@
+![Four Locked Silences Cover](docs/cover.jpg)
+
 # FOUR LOCKED SILENCES
 
 A monochrome atmospheric side-scrolling escape-room anthology built in **Python + Pygame** (and ported to **HTML5 + Web Audio**), featuring four interconnected puzzle chambers.
 
 > **Play Online (Desktop & Mobile):** https://four-locked-silences.pages.dev
 
-![Four Locked Silences Title Screen](docs/screenshots/title.png)
-
 ## Screenshots
 
-| Forgotten Foundry | Midnight Study | Flooded Bunker |
-| :---: | :---: | :---: |
-| ![Forgotten Foundry](docs/screenshots/ch2.png) | ![Midnight Study](docs/screenshots/ch3.png) | ![Flooded Bunker](docs/screenshots/ch4.png) |
+| Misty Ruins | Forgotten Foundry |
+| :---: | :---: |
+| ![Misty Ruins](docs/screenshots/title.png) | ![Forgotten Foundry](docs/screenshots/ch2.png) |
+| **Midnight Study** | **Flooded Bunker** |
+| ![Midnight Study](docs/screenshots/ch3.png) | ![Flooded Bunker](docs/screenshots/ch4.png) |
 
 ## Quick Start
 
@@ -56,7 +58,7 @@ The bundled app will be created at `dist/FourLockedSilences.exe`.
 
 ## Third-Party Notices
 
-All artwork, geometry, and sound effects in this project are generated procedurally by the source code in this repository, with zero external proprietary media or bundled font files (system fonts are loaded dynamically from the player's OS).
+All in-game artwork, geometry, and sound effects in this project are generated procedurally by the source code in this repository, with zero external proprietary media or bundled font files (system fonts are loaded dynamically from the player's OS).
 
 When running from source or bundling with PyInstaller, the following open-source libraries are used:
 
