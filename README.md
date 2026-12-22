@@ -1,6 +1,8 @@
 # FOUR LOCKED SILENCES
 
-A monochrome atmospheric side-scrolling escape-room anthology built in **Python + Pygame**, featuring procedural **NumPy** audio and four interconnected puzzle chambers.
+A monochrome atmospheric side-scrolling escape-room anthology built in **Python + Pygame** (and ported to **HTML5 + Web Audio**), featuring four interconnected puzzle chambers.
+
+> **Play Online (Desktop & Mobile):** https://four-locked-silences.pages.dev
 
 ![Four Locked Silences Title Screen](docs/screenshots/title.png)
 
